@@ -1,0 +1,15 @@
+    1  mkdir ~/tp-docker
+    2  cd ~/tp-docker
+    3  ls ~/tp-docker
+    4  sudo ls ~/tp-docker
+    5  sudo docker images
+    6  sudo docker login
+    7  sudo docker tag choussi-flask-app choussi/choussi-flask-app:latest
+    8  sudo docker push choussi/choussi-flask-app:latest
+    9  history > historique.txt
+   10  history
+   11  hidtory
+   12  history
+   13  historique.txt
+   14  cd ~/tp-docker
+   15  history > historique_commandes.txt
